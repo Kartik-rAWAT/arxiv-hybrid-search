@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#data and embeddings 
+data/
+*.npy
+*.parquet
+*.csv
+
+# model caches and outputs
+.cache/
+benchmarks/results/*.png
