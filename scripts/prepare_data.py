@@ -58,7 +58,7 @@ print("first 5 cs paper :")
 for r in reservoir[:5]:
     print(r["id"], r["year"], r["title"][:50])
 
-df = pd.DataFrame(reservoir)
-df.to_parquet("data/papers.parquet")
-print("Saved", len(df), "papers")
-print(df["year"].value_counts().sort_index())
+#   df = pd.DataFrame(reservoir)
+#   df.to_parquet("data/papers.parquet")
+#   print("Saved", len(df), "papers")
+#   print(df["year"].value_counts().sort_index())
